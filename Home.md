@@ -1,8 +1,16 @@
 # node-red-contrib-dashboard-average-bars
 Calculate and display the average values of msg.payload in a bar chart.
 
+Examples : 
+
+![](https://github.com/nazcasun/node-red-contrib-dashboard-average-bars/blob/master/examples/average-bars2.PNG?raw=true)
+
+![](https://github.com/nazcasun/node-red-contrib-dashboard-average-bars/blob/master/examples/average-bars2.PNG?raw=true)
+
+
 Important :
 The average-bars node is simply and necessarily linked to the node-red dashboard template node. The average-bars node create the input msg of the template node and the template node display the chart.
+
 ![](https://github.com/nazcasun/node-red-contrib-dashboard-average-bars/blob/master/examples/average-bars1.PNG?raw=true)
 
 Note :
