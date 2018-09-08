@@ -5,7 +5,7 @@ Examples :
 
 ![](https://github.com/nazcasun/node-red-contrib-dashboard-average-bars/blob/master/examples/average-bars2.PNG?raw=true)
 
-![](https://github.com/nazcasun/node-red-contrib-dashboard-average-bars/blob/master/examples/average-bars2.PNG?raw=true)
+![](https://github.com/nazcasun/node-red-contrib-dashboard-average-bars/blob/master/examples/average-bars3.PNG?raw=true)
 
 
 Important :
