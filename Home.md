@@ -46,5 +46,5 @@ Decimals : number of decimals to display
 Font color : color of the scale and the values
 
 ## Note 
-Average-bars node values can be cleared by sending the string "clear" in the msg.payload. 
-Node-red reboot: keep the node values by storing the context values ( see contextStorage attribute in settings.js )
+- Average-bars node values can be cleared by sending the string "clear" in the msg.payload. 
+- Node-red reboot: keep the node values by storing the context values ( see contextStorage attribute in settings.js )
