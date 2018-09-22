@@ -6,13 +6,13 @@ Calculate and display the average values of msg.payload in a bar chart.
 ![](https://github.com/nazcasun/node-red-contrib-dashboard-average-bars/blob/master/examples/average-bars3.PNG?raw=true)
 
 
-## Pre-requisites :
+## Pre-requisites 
 node-red-contrib-dashboard-average-bars requires node-red-dashboard.
 The average-bars node is necessarily linked to the node-red-dashboard template node. The average-bars node create the input msg of the template node and the template node display the chart.
 
 ![](https://github.com/nazcasun/node-red-contrib-dashboard-average-bars/blob/master/examples/average-bars1.PNG?raw=true)
 
-## Node properties :
+## Node properties 
 
 X-axis :
 - last hour : 1 bar per minute
@@ -23,7 +23,7 @@ X-axis :
 - msg.topic : 1 bar for each msg.topic
   
 Y-axis : 
-"auto" : y-axis is calculated according to the msg.payload received.
+- "auto" : y-axis is calculated according to the msg.payload received.
 
 Bar style :
 - rectangle : classical bar
@@ -45,6 +45,6 @@ Decimals : number of decimals to display
 
 Font color : color of the scale and the values
 
-## Note :
+## Note 
 Average-bars node values can be cleared by sending the string "clear" in the msg.payload. 
 Node-red reboot: keep the node values by storing the context values ( see contextStorage attribute in settings.js )
